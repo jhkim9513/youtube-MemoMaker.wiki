@@ -2,6 +2,8 @@
 ![로그인gif](https://user-images.githubusercontent.com/66255124/130420248-0de80c8a-38a8-47f7-8863-27852d22a224.gif) <br/> <br/>
 유튜브 찾아보기 <br/>
 ![유튜브찾아보기 gif](https://user-images.githubusercontent.com/66255124/130216222-1f3c97dc-e33a-44e2-a0b4-7723f34af3f0.gif) <br/> <br/>
+메모 생성 <br/>
+![메모 직접 생성 gif](https://user-images.githubusercontent.com/66255124/130422118-93649924-1a93-42f3-9038-8d357af0e960.gif) <br/> <br/>
 메모 검색 <br/>
 ![메모 검색 gif](https://user-images.githubusercontent.com/66255124/130420253-86d34094-7146-4556-b738-d2703f03f917.gif) <br/> <br/>
 메모 디테일 수정 <br/>
