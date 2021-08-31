@@ -5,3 +5,6 @@
 
 ### ABOUT
 youtube 동영상을 가져와서 내가 필요한 정보만 메모하기!
+
+### DEPLOY
+https://memomaker-95.firebaseapp.com/
